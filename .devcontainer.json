@@ -1,0 +1,8 @@
+{
+  "image": "ghcr.io/homebrew/brew:7.0.19",
+  "remoteUser": "linuxbrew",
+  "postCreateCommand": "/home/linuxbrew/.linuxbrew/bin/brew install vim tmux starship hugo -y >/dev/null 2>&1",
+  "forwardPort": [
+    1313
+  ]
+}
