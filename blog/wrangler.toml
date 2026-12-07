@@ -1,0 +1,17 @@
+name = "ramelladev-blog"
+compatibility_date = "2026-12-06"
+
+[[routes]]
+pattern = "ramella.dev"
+custom_domain = true
+
+[[routes]]
+pattern = "www.ramella.dev"
+custom_domain = true
+
+[build]
+command = "hugo"
+
+[assets]
+directory = "./public"
+not_found_handling = "404-page"
