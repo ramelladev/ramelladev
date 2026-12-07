@@ -1,18 +1,28 @@
 baseURL: https://ramella.dev/
 locale: en-us
-theme: shibui
 title: The Ramella Stack
+module:
+  imports:
+    path: github.com/hugo-sid/hugo-blog-awesome/v2
 params:
-  author: Brandon Ramella
-  email: brandon@ramella.dev
-menu:      
-  main:      
-    - name: Posts      
-      url: /articles/      
-      weight: 1      
-    - name: About      
-      url: /about/      
-      weight: 2      
-    - name: Tags      
-      url: /tags/      
-      weight: 3
+  author:
+    avatar: avatar.jpg
+    intro: Brandon Ramella
+    name: Brandon Ramella
+    description: This is my corner of the internet to learn in public. I share projects, discoveries, and the occasional troubleshooting adventure along the way.
+  socialIcons:
+    - name: github
+      url: https://github.com/ramelladev
+    - name: linkedin
+      url: https://www.linkedin.com/in/brandon-ramella/
+menu:
+  main:
+    - pageRef: /
+      name: Home
+      url: /
+      weight: 10
+    - pageRef: About
+      name: About
+      url: /about-me
+      weight: 30
+
