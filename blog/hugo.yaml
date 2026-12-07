@@ -1,0 +1,18 @@
+baseURL: https://ramella.dev/
+locale: en-us
+theme: shibui
+title: The Ramella Stack
+params:
+  author: Brandon Ramella
+  email: brandon@ramella.dev
+menu:      
+  main:      
+    - name: Posts      
+      url: /articles/      
+      weight: 1      
+    - name: About      
+      url: /about/      
+      weight: 2      
+    - name: Tags      
+      url: /tags/      
+      weight: 3
