@@ -46,7 +46,7 @@ At this point, I have my directory structure and I have a theme I want, but I ne
 #hugo.yaml
 baseURL: https://ramella.dev/
 locale: en-us
-title: The Ramella Stack
+title: Ramella's RAMblings
 module:
   imports:
     path: github.com/hugo-sid/hugo-blog-awesome/v2
